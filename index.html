@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vaibhav Sonkeshariya — CSE Student &amp; ML/Security Builder</title>
+<meta name="description" content="Portfolio of Vaibhav Sonkeshariya — B.Tech CSE student at VIT Bhopal, building ML-based anomaly detection and full-stack systems.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="scanline" aria-hidden="true"></div>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-logo">VS<span class="cursor-blink">_</span></a>
+    <div class="nav-links">
+      <a href="#about"><span class="nav-num">01</span>about</a>
+      <a href="#skills"><span class="nav-num">02</span>skills</a>
+      <a href="#projects"><span class="nav-num">03</span>projects</a>
+      <a href="#achievements"><span class="nav-num">04</span>log</a>
+      <a href="#contact"><span class="nav-num">05</span>contact</a>
+    </div>
+    <a href="Vaibhav_Sonkeshariya_Resume.pdf" class="nav-cta" download>Resume ↓</a>
+    <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="nav-mobile" id="navMobile">
+    <a href="#about">01 / about</a>
+    <a href="#skills">02 / skills</a>
+    <a href="#projects">03 / projects</a>
+    <a href="#achievements">04 / log</a>
+    <a href="#contact">05 / contact</a>
+    <a href="Vaibhav_Sonkeshariya_Resume.pdf" download>Download résumé ↓</a>
+  </div>
+</nav>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="hero-inner">
+
+      <div class="hero-text">
+        <p class="eyebrow"><span class="dot"></span>online — accepting opportunities</p>
+        <h1 class="hero-title">
+          Vaibhav<br>Sonkeshariya
+        </h1>
+        <p class="hero-sub">
+          B.Tech CSE student at VIT Bhopal who builds systems that tell
+          normal traffic from malicious traffic &mdash; then figures out
+          what to automate next.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View projects</a>
+          <a href="#contact" class="btn btn-ghost">Get in touch</a>
+        </div>
+        <div class="hero-meta">
+          <a href="https://github.com/vaibhavson" target="_blank" rel="noopener">github.com/vaibhavson</a>
+          <span class="meta-sep">/</span>
+          <a href="https://linkedin.com/in/vaibhavsonkeshariya" target="_blank" rel="noopener">linkedin</a>
+          <span class="meta-sep">/</span>
+          <a href="mailto:imvaibhav.2006@gmail.com">email</a>
+        </div>
+      </div>
+
+      <div class="hero-monitor" role="img" aria-label="Simulated live traffic classification monitor">
+        <div class="monitor-head">
+          <div class="monitor-dots"><span></span><span></span><span></span></div>
+          <span class="monitor-title">iwsar &mdash; traffic_classifier.log</span>
+          <span class="monitor-live">● LIVE</span>
+        </div>
+        <div class="monitor-body" id="monitorBody"></div>
+        <div class="monitor-stats">
+          <div class="stat">
+            <span class="stat-value" id="statAccuracy">0%</span>
+            <span class="stat-label">accuracy</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value" id="statBlocked">0</span>
+            <span class="stat-label">blocked</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value" id="statLatency">0ms</span>
+            <span class="stat-label">avg latency</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="section">
+    <div class="section-inner">
+      <p class="cmd-label">$ whoami</p>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p>
+            I'm a third-year Computer Science student at VIT Bhopal University,
+            most interested in the point where machine learning meets network
+            and web security &mdash; teaching a system to notice the request
+            that doesn't belong.
+          </p>
+          <p>
+            Most of my project time goes into anomaly detection: classifying
+            traffic, catching intrusions, and building the dashboards that let
+            a human act on what the model finds. Outside of that, I ship
+            regular full-stack products end to end &mdash; frontend, backend,
+            deployment, the works.
+          </p>
+          <p>
+            Currently prepping for placements, and building
+            <strong>Anubhav</strong>, a smart-board EdTech tool for rural
+            classrooms, as part of my EPICS coursework.
+          </p>
+        </div>
+        <aside class="about-card">
+          <dl class="about-facts">
+            <div>
+              <dt>Institute</dt>
+              <dd>VIT Bhopal University</dd>
+            </div>
+            <div>
+              <dt>Program</dt>
+              <dd>B.Tech, Computer Science</dd>
+            </div>
+            <div>
+              <dt>Timeline</dt>
+              <dd>2024 &ndash; 2028</dd>
+            </div>
+            <div>
+              <dt>CGPA</dt>
+              <dd>8.57 / 10.0</dd>
+            </div>
+            <div>
+              <dt>Based in</dt>
+              <dd>Bhopal, India</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section id="skills" class="section section-alt">
+    <div class="section-inner">
+      <p class="cmd-label">$ cat skills.json</p>
+      <div class="skills-grid">
+
+        <div class="skill-block">
+          <h3>Languages &amp; DSA</h3>
+          <div class="chip-row">
+            <span class="chip">C++</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">HTML</span>
+            <span class="chip">CSS</span>
+            <span class="chip">Data Structures &amp; Algorithms</span>
+          </div>
+        </div>
+
+        <div class="skill-block">
+          <h3>Frameworks &amp; Libraries</h3>
+          <div class="chip-row">
+            <span class="chip">React.js</span>
+            <span class="chip">Flask REST API</span>
+            <span class="chip">TensorFlow</span>
+            <span class="chip">Keras</span>
+            <span class="chip">Scikit-learn</span>
+            <span class="chip">NumPy</span>
+            <span class="chip">Pandas</span>
+          </div>
+        </div>
+
+        <div class="skill-block">
+          <h3>Tools &amp; Platforms</h3>
+          <div class="chip-row">
+            <span class="chip">Git &amp; GitHub</span>
+            <span class="chip">Docker</span>
+            <span class="chip">MongoDB</span>
+            <span class="chip">AWS / GCP / Azure</span>
+          </div>
+        </div>
+
+        <div class="skill-block">
+          <h3>Domains</h3>
+          <div class="chip-row">
+            <span class="chip">Machine Learning</span>
+            <span class="chip">Anomaly Detection</span>
+            <span class="chip">Intrusion Detection Systems</span>
+            <span class="chip">Web App Security</span>
+            <span class="chip">Network Security</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section id="projects" class="section">
+    <div class="section-inner">
+      <p class="cmd-label">$ ls ./projects</p>
+      <h2 class="section-title">Selected work</h2>
+
+      <div class="projects-list">
+
+        <article class="project">
+          <div class="project-head">
+            <h3>IWSAR</h3>
+            <span class="project-tag tag-security">security · ml</span>
+          </div>
+          <p class="project-sub">Intelligent Website Security &amp; Anomaly Response</p>
+          <p class="project-desc">
+            End-to-end web anomaly detection system combining Random Forest
+            and LSTM to classify HTTP/HTTPS traffic as normal or malicious in
+            real time, with automated response &mdash; IP blocking, request
+            throttling, and alerting &mdash; so admins aren't the first line
+            of defense.
+          </p>
+          <div class="project-metrics">
+            <div><span>95%+</span>accuracy</div>
+            <div><span>94%</span>precision</div>
+            <div><span>96%</span>recall</div>
+            <div><span>95%</span>F1-score</div>
+          </div>
+          <div class="chip-row chip-row-tight">
+            <span class="chip chip-mono">Python</span>
+            <span class="chip chip-mono">Flask</span>
+            <span class="chip chip-mono">React.js</span>
+            <span class="chip chip-mono">MongoDB</span>
+            <span class="chip chip-mono">Random Forest</span>
+            <span class="chip chip-mono">LSTM</span>
+            <span class="chip chip-mono">Docker</span>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-head">
+            <h3>NEXTSHIELD</h3>
+            <span class="project-tag tag-security">security · ml</span>
+          </div>
+          <p class="project-sub">ML-Based Intrusion Detection System for WiFi Networks</p>
+          <p class="project-desc">
+            Hybrid supervised + unsupervised IDS targeting rogue access
+            points, packet sniffing, and DoS attacks. Real-time packet
+            capture with Scapy/PyShark, and Isolation Forest for catching
+            zero-day threats with no labelled data required.
+          </p>
+          <div class="project-metrics">
+            <div><span>98.92%</span>accuracy</div>
+            <div><span>98.80%</span>AUC</div>
+            <div><span>11ms</span>latency</div>
+            <div><span>3</span>datasets validated</div>
+          </div>
+          <div class="chip-row chip-row-tight">
+            <span class="chip chip-mono">Python</span>
+            <span class="chip chip-mono">Scikit-learn</span>
+            <span class="chip chip-mono">TensorFlow</span>
+            <span class="chip chip-mono">Scapy / PyShark</span>
+            <span class="chip chip-mono">NumPy</span>
+            <span class="chip chip-mono">Pandas</span>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-head">
+            <h3>AuditAI</h3>
+            <span class="project-tag tag-product">full-stack</span>
+          </div>
+          <p class="project-sub">AI spend audit tool for startups</p>
+          <p class="project-desc">
+            Full-stack app that audits AI tool spend &mdash; comparing 8
+            tools like Cursor, Claude, ChatGPT, and Copilot on plan fit, seat
+            sizing, and cross-tool alternatives. Deterministic pricing engine
+            with 6 rules verified against vendor pricing pages, Anthropic API
+            for AI-generated summaries, and a lead capture pipeline with
+            abuse protection.
+          </p>
+          <div class="project-metrics">
+            <div><span>8</span>tools audited</div>
+            <div><span>6</span>pricing rules</div>
+            <div><span>7</span>Vitest tests</div>
+          </div>
+          <div class="chip-row chip-row-tight">
+            <span class="chip chip-mono">Next.js</span>
+            <span class="chip chip-mono">TypeScript</span>
+            <span class="chip chip-mono">Supabase</span>
+            <span class="chip chip-mono">Resend</span>
+            <span class="chip chip-mono">Anthropic API</span>
+            <span class="chip chip-mono">Vercel</span>
+          </div>
+          <a href="https://github.com/Vaibhavson/AuditAI.git" target="_blank" rel="noopener" class="project-link">
+            View repository →
+          </a>
+        </article>
+
+        <article class="project">
+          <div class="project-head">
+            <h3>Health Navigator Pro</h3>
+            <span class="project-tag tag-product">frontend</span>
+          </div>
+          <p class="project-sub">Healthcare resource discovery app</p>
+          <p class="project-desc">
+            Web app that helps users discover and interact with healthcare
+            resources and services, with a responsive, mobile-first interface
+            built for cross-browser reliability.
+          </p>
+          <div class="chip-row chip-row-tight">
+            <span class="chip chip-mono">React.js</span>
+            <span class="chip chip-mono">JavaScript</span>
+            <span class="chip chip-mono">CSS</span>
+          </div>
+          <a href="https://github.com/MparthXD/health-navigator-pro" target="_blank" rel="noopener" class="project-link">
+            View repository →
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ACHIEVEMENTS ============ -->
+  <section id="achievements" class="section section-alt">
+    <div class="section-inner">
+      <p class="cmd-label">$ tail -f achievements.log</p>
+      <ul class="log-list">
+        <li>
+          <span class="log-time">2026</span>
+          <span class="log-tag log-win">WINNER</span>
+          <span class="log-text">1st place, internal college hackathon &mdash; delivered a working solution against multiple teams under time pressure.</span>
+        </li>
+        <li>
+          <span class="log-time">2026</span>
+          <span class="log-tag log-finalist">FINALIST</span>
+          <span class="log-text">VIT Bhopal × JHU Hackathon 2026 &mdash; finalist round of an inter-university hackathon with Johns Hopkins University.</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="section contact-section">
+    <div class="section-inner">
+      <p class="cmd-label">$ ping vaibhav</p>
+      <h2 class="section-title">Let's talk</h2>
+      <p class="contact-sub">
+        Open to internships, placements, and interesting problems.
+        Fastest way to reach me is email.
+      </p>
+      <div class="contact-links">
+        <a href="mailto:imvaibhav.2006@gmail.com" class="contact-link">
+          <span class="contact-label">email</span>
+          <span class="contact-value">imvaibhav.2006@gmail.com</span>
+        </a>
+        <a href="https://github.com/vaibhavson" target="_blank" rel="noopener" class="contact-link">
+          <span class="contact-label">github</span>
+          <span class="contact-value">github.com/vaibhavson</span>
+        </a>
+        <a href="https://linkedin.com/in/vaibhavsonkeshariya" target="_blank" rel="noopener" class="contact-link">
+          <span class="contact-label">linkedin</span>
+          <span class="contact-value">linkedin.com/in/vaibhavsonkeshariya</span>
+        </a>
+      </div>
+      <a href="Vaibhav_Sonkeshariya_Resume.pdf" class="btn btn-primary btn-lg" download>Download résumé ↓</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="section-inner footer-inner">
+    <span>© 2026 Vaibhav Sonkeshariya</span>
+    <span class="footer-sep">/</span>
+    <span>built from scratch, deployed on GitHub Pages</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
